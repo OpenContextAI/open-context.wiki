@@ -1,13 +1,3 @@
-
-## Table of Contents
-1. [[Branch Strategy](https://claude.ai/chat/1126da73-ba9a-47dd-b9e7-53e769144670#branch-strategy)](#branch-strategy)
-2. [[Pull Request Guidelines](https://claude.ai/chat/1126da73-ba9a-47dd-b9e7-53e769144670#pull-request-guidelines)](#pull-request-guidelines)
-3. [[Issue Templates](https://claude.ai/chat/1126da73-ba9a-47dd-b9e7-53e769144670#issue-templates)](#issue-templates)
-4. [[Pull Request Template](https://claude.ai/chat/1126da73-ba9a-47dd-b9e7-53e769144670#pull-request-template)](#pull-request-template)
-5. [[Code Review Guidelines](https://claude.ai/chat/1126da73-ba9a-47dd-b9e7-53e769144670#code-review-guidelines)](#code-review-guidelines)
-
----
-
 ## Branch Strategy
 
 ### Git Flow Based Branch Strategy
