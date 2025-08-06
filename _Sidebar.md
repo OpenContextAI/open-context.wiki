@@ -1,5 +1,4 @@
 **Project Management**
-- [Getting Started](https://github.com/OpenContextAI/open-context/wiki/Getting-Started)
 - [Release Process](https://github.com/OpenContextAI/open-context/wiki/Release-Process)
 - [Issue Tracking](https://github.com/OpenContextAI/open-context/wiki/Issue-Tracking)
 
@@ -11,6 +10,7 @@
 
 
 **Documentation**
+- [Installation and Setup](https://github.com/OpenContextAI/open-context/wiki/Installation-and-Setup)
 - [Getting Started](https://github.com/OpenContextAI/open-context/wiki/Getting-Started)
 - [API](https://github.com/OpenContextAI/open-context/wiki/API)
 
