@@ -1,3 +1,27 @@
+## **Contributing Guidelines**
+
+### Getting Started
+1. Fork the repository
+2. Clone your fork locally
+3. Create a feature branch
+4. Make your changes
+5. Test your changes
+6. Submit a pull request
+
+### Code Standards
+- Follow existing code style
+- Write meaningful commit messages
+- Include tests for new features
+- Update documentation as needed
+
+### Community Guidelines
+- Be respectful and inclusive
+- Provide constructive feedback
+- Help others learn and grow
+- Follow the project's Code of Conduct
+
+
+
 ## **Branch Strategy**
 
 ### Git Flow Based Branch Strategy
@@ -227,26 +251,4 @@ Follow [[Semantic Versioning](https://semver.org/)](https://semver.org/):
 7. Create GitHub release
 
 ---
-
-## Contributing Guidelines
-
-### Getting Started
-1. Fork the repository
-2. Clone your fork locally
-3. Create a feature branch
-4. Make your changes
-5. Test your changes
-6. Submit a pull request
-
-### Code Standards
-- Follow existing code style
-- Write meaningful commit messages
-- Include tests for new features
-- Update documentation as needed
-
-### Community Guidelines
-- Be respectful and inclusive
-- Provide constructive feedback
-- Help others learn and grow
-- Follow the project's Code of Conduct
 
