@@ -1,5 +1,3 @@
-## Release Process
-
 ### Version Numbering
 Follow [[Semantic Versioning](https://semver.org/)](https://semver.org/):
 - **MAJOR**: Breaking changes
