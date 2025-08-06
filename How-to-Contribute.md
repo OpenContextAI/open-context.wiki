@@ -1,4 +1,3 @@
-# Open Source Project Management Guidelines
 
 ## Table of Contents
 1. [[Branch Strategy](https://claude.ai/chat/1126da73-ba9a-47dd-b9e7-53e769144670#branch-strategy)](#branch-strategy)
