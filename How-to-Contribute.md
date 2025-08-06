@@ -1,4 +1,4 @@
-## Branch Strategy
+## **Branch Strategy**
 
 ### Git Flow Based Branch Strategy
 
@@ -58,7 +58,7 @@ release/1.2.0
 
 ---
 
-## Pull Request Guidelines
+## **Pull Request Guidelines**
 
 ### PR Title Format
 
@@ -101,7 +101,7 @@ Types:
 
 ---
 
-## Issue Templates
+## **Issue Templates**
 
 ### Bug Report Template
 
@@ -114,17 +114,17 @@ labels: bug
 assignees: ''
 ---
 
-## Bug Description
+## **Bug Description**
 A clear and concise description of what the bug is.
 
-## Steps to Reproduce
+## **Steps to Reproduce**
 Steps to reproduce the behavior:
 1. Go to '...'
 2. Click on '....'
 3. Scroll down to '....'
 4. See error
 
-## Expected Behavior
+## E**xpected Behavior**
 A clear and concise description of what you expected to happen.
 
 ## Actual Behavior
