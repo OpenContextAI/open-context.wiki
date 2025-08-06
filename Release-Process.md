@@ -1,5 +1,3 @@
----
-
 ## Release Process
 
 ### Version Numbering
