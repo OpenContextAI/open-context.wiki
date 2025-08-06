@@ -1,5 +1,5 @@
 ### Version Numbering
-Follow [[[Semantic Versioning](https://semver.org/)](https://semver.org/)](https://semver.org/):
+Follow [[[Semantic Versioning](https://semver.org/)]
 - **MAJOR**: Breaking changes
   - Example: `1.5.3` → `2.0.0` (API interface changes, incompatible with existing code)
 - **MINOR**: New features (backward compatible)
