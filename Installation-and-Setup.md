@@ -29,14 +29,7 @@ docker compose up -d
 docker compose logs -f
 ```
 
-### 3. Download Embedding Model
-
-```bash
-# Download the default embedding model (required for first run)
-docker compose exec ollama ollama pull dengcao/Qwen3-Embedding-0.6B:F16
-```
-
-### 4. Verify Installation
+### 3. Verify Installation
 
 ```bash
 # Check service health
@@ -46,7 +39,7 @@ curl http://localhost:8080/actuator/health
 # {"status":"UP","groups":["liveness","readiness"]}
 ```
 
-### 5. Access Interfaces
+### 4. Access Interfaces
 
 - **Admin UI**: http://localhost:3001
 - **Core API**: http://localhost:8080
