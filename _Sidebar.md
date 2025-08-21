@@ -6,7 +6,6 @@
 **Contributing**
 - [How to Contribute](https://github.com/OpenContextAI/open-context/wiki/How-to-Contribute)
 - [Coding Guidelines](https://github.com/OpenContextAI/open-context/wiki/Coding-Guidelines)
-- [Submitting Bugs and Suggestions](https://github.com/OpenContextAI/open-context/wiki/Submitting-Bugs-and-Suggestions)
 
 
 **Documentation**
