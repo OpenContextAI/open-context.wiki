@@ -58,7 +58,7 @@ OpenContext uses Docker Compose to orchestrate multiple services. The main confi
 | Service | Internal Port | External Port | Purpose |
 |---------|---------------|---------------|---------|
 | open-context-core | 8080 | 8080 | Main application backend |
-| open-context-admin-ui | 3000 | 3001 | Web administration interface |
+| open-context-admin-ui | 80 | 3001 | Web administration interface |
 | open-context-mcp-adapter | 3000 | 3000 | MCP protocol gateway |
 | postgres | 5432 | 5432 | Metadata database |
 | elasticsearch | 9200 | 9200 | Search engine and vector store |
